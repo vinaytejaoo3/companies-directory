@@ -1,0 +1,164 @@
+{
+  "companies": [
+    {
+      "id": 1,
+      "name": "Alpha Technologies",
+      "location": "Bangalore",
+      "industry": "IT Services",
+      "employees": 250,
+      "website": "https://alpha-tech.com"
+    },
+    {
+      "id": 2,
+      "name": "Green Foods",
+      "location": "Mumbai",
+      "industry": "Food & Beverage",
+      "employees": 120,
+      "website": "https://greenfoods.in"
+    },
+    {
+      "id": 3,
+      "name": "MovieFlix",
+      "location": "Hyderabad",
+      "industry": "Entertainment",
+      "employees": 200,
+      "website": "https://movieflix-media.com"
+    },
+    {
+      "id": 4,
+      "name": "HealthPlus",
+      "location": "Delhi",
+      "industry": "Healthcare",
+      "employees": 80,
+      "website": "https://healthplus.in"
+    },
+    {
+      "id": 5,
+      "name": "EduSmart Academy",
+      "location": "Chennai",
+      "industry": "Education",
+      "employees": 60,
+      "website": "https://edusmartacademy.com"
+    },
+    {
+      "id": 6,
+      "name": "Bright Retail Mart",
+      "location": "Pune",
+      "industry": "Retail",
+      "employees": 150,
+      "website": "https://brightmart.in"
+    },
+    {
+      "id": 7,
+      "name": "Nova Logistics",
+      "location": "Kolkata",
+      "industry": "Logistics",
+      "employees": 180,
+      "website": "https://novalogistics.co"
+    },
+    {
+      "id": 8,
+      "name": "Urban Real Estates",
+      "location": "Delhi",
+      "industry": "Real Estate",
+      "employees": 140,
+      "website": "https://urbanrealestate.com"
+    },
+    {
+      "id": 9,
+      "name": "FinTrust Capital",
+      "location": "Mumbai",
+      "industry": "Finance",
+      "employees": 300,
+      "website": "https://fintrustcapital.com"
+    },
+    {
+      "id": 10,
+      "name": "Quantum Softwares",
+      "location": "Bangalore",
+      "industry": "IT Services",
+      "employees": 220,
+      "website": "https://quantumsoftwares.com"
+    },
+    {
+      "id": 11,
+      "name": "FreshBite Snacks",
+      "location": "Hyderabad",
+      "industry": "Food & Beverage",
+      "employees": 95,
+      "website": "https://freshbitesnacks.in"
+    },
+    {
+      "id": 12,
+      "name": "MediCare Clinics",
+      "location": "Kochi",
+      "industry": "Healthcare",
+      "employees": 110,
+      "website": "https://medicareclinics.in"
+    },
+    {
+      "id": 13,
+      "name": "Bolt Manufacturing",
+      "location": "Surat",
+      "industry": "Manufacturing",
+      "employees": 260,
+      "website": "https://boltmanufacturing.com"
+    },
+    {
+      "id": 14,
+      "name": "SkyNet Communications",
+      "location": "Chennai",
+      "industry": "Telecom",
+      "employees": 170,
+      "website": "https://skynet-telecom.in"
+    },
+    {
+      "id": 15,
+      "name": "Smart Interiors",
+      "location": "Jaipur",
+      "industry": "Interior Design",
+      "employees": 55,
+      "website": "https://smartinteriors.co"
+    },
+    {
+      "id": 16,
+      "name": "Rapid Wheels",
+      "location": "Ahmedabad",
+      "industry": "Automotive",
+      "employees": 190,
+      "website": "https://rapidwheels.in"
+    },
+    {
+      "id": 17,
+      "name": "BlueWave Energy",
+      "location": "Visakhapatnam",
+      "industry": "Energy",
+      "employees": 280,
+      "website": "https://bluewaveenergy.com"
+    },
+    {
+      "id": 18,
+      "name": "DataCore Analytics",
+      "location": "Gurgaon",
+      "industry": "Data Analytics",
+      "employees": 130,
+      "website": "https://datacoreanalytics.in"
+    },
+    {
+      "id": 19,
+      "name": "Creative Studios",
+      "location": "Kolkata",
+      "industry": "Media & Design",
+      "employees": 75,
+      "website": "https://creativestudios.co"
+    },
+    {
+      "id": 20,
+      "name": "AeroTech Innovations",
+      "location": "Bangalore",
+      "industry": "Aerospace",
+      "employees": 210,
+      "website": "https://aerotechinnovations.com"
+    }
+  ] 
+}
